@@ -1,0 +1,2 @@
+# Instructions for coding agents
+Read IMPLEMENTATION_STATUS.md first and keep it truthful. Never claim a build or test passed without running it. Backend: Java 21, `com.sangam`, DTOs not entities in APIs, authorization enforced server-side, owner-only actions return 404 to others. Mobile: strict TypeScript, tokens from `theme/tokens.ts`, no secrets in the bundle, tokens only in SecureStore. Brand name is Sangam everywhere (never "IRL"). Do not add feeds, appearance ranking, or follower counts.

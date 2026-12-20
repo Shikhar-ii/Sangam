@@ -1,0 +1,4 @@
+# Security (current state)
+Implemented in code: OIDC resource-server JWT validation, stateless sessions, deny-by-default routes, role gate on `/api/v1/admin/**`, bean validation, parameterised queries, ownership checks returning 404, generic 500 messages, tokens in SecureStore, dev-adapter prod guard, 18+ DB constraint, replay-table schema.
+Not yet implemented: rate limiting, brute-force protection (delegated to the IdP), upload validation, WebSocket auth, audit-log writes, webhook signature checks, refresh-token handling, dependency scanning in CI beyond `npm audit`.
+Threat model (fake accounts, impersonation, location exposure, harassment, BOLA, malicious uploads, spam, account takeover, verification bypass, admin misuse, provider failure, data exposure): **not yet written**. Nothing here has had an independent security review.

@@ -1,0 +1,18 @@
+spring:
+  application.name: sangam-backend
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/sangam}
+    username: ${DB_USER:sangam}
+    password: ${DB_PASSWORD:}
+  jpa:
+    open-in-view: false
+    hibernate.ddl-auto: validate
+  flyway.enabled: true
+  security.oauth2.resourceserver.jwt.issuer-uri: ${OIDC_ISSUER_URI:http://localhost:8081/realms/sangam}
+management.endpoints.web.exposure.include: health,info,metrics,prometheus
+sangam:
+  matching:
+    weights: { interests: 0.30, availability: 0.25, location: 0.20, budget: 0.15, groupSize: 0.10 }
+  dev:
+    mock-auth-enabled: ${SANGAM_MOCK_AUTH:false}
+    mock-verification-enabled: ${SANGAM_MOCK_VERIFICATION:false}
